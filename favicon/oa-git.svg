@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f2024"/>
+      <stop offset="100%" stop-color="#19232d"/>
+    </linearGradient>
+    <linearGradient id="og-main" x1="58" y1="48" x2="58" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="og-branch" x1="58" y1="96" x2="102" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="34" fill="url(#og-bg)"/>
+  <rect x="24" y="24" width="112" height="112" rx="22" fill="#13252a" stroke="#284750" stroke-width="3"/>
+  <g stroke="#284750" stroke-width="2.5" stroke-linecap="round" opacity="0.65">
+    <path d="M24 54h11M24 80h11M24 106h11M125 54h11M125 80h11M125 106h11"/>
+  </g>
+  <path d="M58 100 L 58 84 L 74 68 L 102 68 L 102 52" fill="none" stroke="url(#og-branch)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M102 68 L 102 96 L 86 112 L 58 112" fill="none" stroke="#f472b6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7" opacity="0.8"/>
+  <path d="M58 48 L 58 112" fill="none" stroke="url(#og-main)" stroke-width="7.5" stroke-linecap="round"/>
+  <circle cx="58" cy="48" r="11" fill="#0f2024" stroke="#34d399" stroke-width="6"/>
+  <circle cx="58" cy="48" r="3.5" fill="#34d399"/>
+  <circle cx="58" cy="112" r="11" fill="#0f2024" stroke="#2dd4bf" stroke-width="6"/>
+  <circle cx="58" cy="112" r="3.5" fill="#2dd4bf"/>
+  <circle cx="102" cy="52" r="11" fill="#0f2024" stroke="#fb923c" stroke-width="6"/>
+  <circle cx="102" cy="52" r="3.5" fill="#fb923c"/>
+  <rect x="94" y="96" width="16" height="16" rx="4" fill="#13252a" stroke="#f472b6" stroke-width="3.5"/>
+  <circle cx="102" cy="104" r="2.6" fill="#f472b6"/>
+</svg>
